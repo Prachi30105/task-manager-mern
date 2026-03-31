@@ -1,3 +1,8 @@
+![React](https://img.shields.io/badge/Frontend-React-blue)
+![Node.js](https://img.shields.io/badge/Backend-Node.js-green)
+![Express](https://img.shields.io/badge/Framework-Express-black)
+![MongoDB](https://img.shields.io/badge/Database-MongoDB-darkgreen)
+
 # Task Manager – MERN Stack Application
 
 A full-stack task management web application built using React, Node.js, Express, and MongoDB.  
